@@ -7,8 +7,8 @@ metadata:
 
 In yoonmoon `SKILL.md` files, the body uses pseudo-XML section tags like `<role>`, `<resources>`, `<workflow>`, `<phase n=...>`, `<outputFormat>`, `<preservationRules>`, `<followupCommands>`, `<outOfScope>`.
 
-None of the 5 original skills (humanize, detect, proofread, restyle, translate-polish) use an `<output>...</output>` wrapper tag.
+None of the 6 skills use an `<output>...</output>` wrapper tag.
 
-**Why:** During PR #2 review a finding claimed `skills/polish-all/SKILL.md` ended with a stray `</output>` (line 107) and `references/pipeline-guide.md` with `</output>` (line 91). That finding was a FALSE POSITIVE — verified against the actual files: SKILL.md ends at line 106 with `</outOfScope>`, pipeline-guide.md has 90 lines, and grep finds zero `<output>` tags. The reviewer had misattributed its own result-wrapper markup as file content (evidence-misattribution failure class). The general convention below still holds; the specific PR #2 example did not occur.
+**Why:** A reviewer can misattribute its own result-wrapper markup (`<output>`) as file content and report a stray tag that does not exist in the file.
 
-**How to apply:** The house convention (no `<output>` wrapper tag) is real and useful. But before flagging an unbalanced tag, OPEN the cited file/line and confirm the markup actually exists there — do not trust a finding that may have captured wrapper markup. Unmatched tags are a real defect only when present in the file.
+**How to apply:** Before flagging an unbalanced tag, OPEN the cited file/line and confirm the markup actually exists there — do not trust a finding that may have captured wrapper markup. Unmatched tags are a real defect only when present in the file.
