@@ -11,4 +11,4 @@ It ships 6 skills under `skills/`: detect, humanize, proofread, restyle, transla
 
 **Why:** No application source code — review criteria are JSON validity, YAML frontmatter validity, skill-name uniqueness (dir must equal frontmatter `name`), engineering standards (file <=500 LOC, DRY), and logical coherence of the skill prose.
 
-**How to apply:** When reviewing this repo, validate JSON with a parser, confirm `name:` matches the directory, check LOC counts, and read reference-path links to confirm targets exist. The shared AI-tell taxonomy in `humanize/references/ai-tell-taxonomy.md` has 10 categories; cats 1 (번역투), 2 (피동·사동), 6 (형식명사·명사화) overlap with translationese handled by translate-polish.
+**How to apply:** When reviewing this repo, validate JSON with a parser, confirm `name:` matches the directory, check LOC counts, and read reference-path links to confirm targets exist. The shared AI-tell taxonomy in `humanize/references/ai-tell-taxonomy.md` has 11 categories; cats 1 (번역투), 2 (피동·사동), 6 (형식명사·명사화) overlap with translationese handled by translate-polish.
